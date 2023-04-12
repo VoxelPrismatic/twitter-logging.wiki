@@ -56,6 +56,5 @@ If you do not feel comfortable with that, please use [this tool](https://discord
 where the `Client ID` at the bottom of the page is the bot ID you copied previously.
 
 # Next
-
-
+[Twitter link archiving channels](https://github.com/VoxelPrismatic/twitter-logging/wiki/Twitter-link-archiving-channels)
 

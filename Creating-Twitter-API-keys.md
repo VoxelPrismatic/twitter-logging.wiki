@@ -1,12 +1,14 @@
+# Create your API Tokens
 This bot interacts with the Twitter API directly, it does NOT scrape the site.
 
 You will need to create to create at least one account at the [Twitter API Dashboard](https://developer.twitter.com/en/portal/dashboard).
 The API in question **must be API v2**, v1.1 will not work.
 If I recall correctly, each Twitter account can have at most one API v2 bot. 
 
-Having more tokens means less interruptions when tracking lots of tweeters. The bot will automatically switch to
-the next token if the current one is hitting a rate limit.
+Having more tokens means less interruptions when tracking lots of tweeters. 
+The bot will automatically switch to the next token if the current one is hitting a rate limit.
 
+# Adding to code
 In the code, you'll find this section at the top:
 ```py
 tokens = [

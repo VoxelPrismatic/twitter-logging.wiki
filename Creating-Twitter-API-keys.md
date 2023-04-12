@@ -32,4 +32,4 @@ However, with under 20 accounts being tracked, one or two should be enough, but 
 [Refresh frequency]
 
 # Next
-[How to track accounts]
+[How to track accounts](https://github.com/VoxelPrismatic/twitter-logging/wiki/How-to-follow-tweeters)

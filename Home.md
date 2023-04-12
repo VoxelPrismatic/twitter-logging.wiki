@@ -5,5 +5,5 @@ From top to bottom, this is the order:
 2. [Followed tweeters](https://github.com/VoxelPrismatic/twitter-logging/wiki/How-to-follow-tweeters)
 3. [Discord bot token](https://github.com/VoxelPrismatic/twitter-logging/wiki/Creating-the-Discord-bot)
 4. [Twitter link archiving channels](https://github.com/VoxelPrismatic/twitter-logging/wiki/Twitter-link-archiving-channels)
-5. Tweet refresh frequency
+5. [Tweet refresh frequency](https://github.com/VoxelPrismatic/twitter-logging/wiki/Tweet-refresh-frequency)
 6. Other things

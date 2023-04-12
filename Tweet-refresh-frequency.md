@@ -16,3 +16,4 @@ wait 15 seconds after that before fetching the next batch.
 The bot will automatically switch tokens and wait 5 seconds if you hit the rate limit.
 
 # Next
+[Other things](https://github.com/VoxelPrismatic/twitter-logging/wiki/Other-things)

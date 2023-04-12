@@ -54,4 +54,4 @@ Where `elonmusk`, `kde` and the others are the account handles. Not usernames, a
 To find the channel ID, right click on a channel and click on `channel ID` at the bottom of the menu.
 
 # Next
-[Discord bot token]
+[Discord bot token](https://github.com/VoxelPrismatic/twitter-logging/wiki/Creating-the-Discord-bot)

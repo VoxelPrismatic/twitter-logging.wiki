@@ -31,5 +31,5 @@ as shown in the previous example. Each token, except for the last one, MUST be f
 However, with under 20 accounts being tracked, one or two should be enough, but it depends on your
 [Refresh frequency]
 
-### Next
+# Next
 [How to track accounts]

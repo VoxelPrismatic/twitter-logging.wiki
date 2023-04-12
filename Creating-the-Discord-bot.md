@@ -2,7 +2,7 @@
 [Followed tweeters](https://github.com/VoxelPrismatic/twitter-logging/wiki/How-to-follow-tweeters)
 
 # How to create your Discord bot
-### Create application
+## Create application
 1. Visit the [Discord Developer Portal](https://discord.com/developers/applications)
 2. Up by your profile picture in the top right, click on `Create Application`
 3. Enter a name, like `TWITTER ;]` or something

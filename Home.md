@@ -1,7 +1,4 @@
-This is to help you set up your twitter bot quickly.
-
 # Installation
-# Set up
 **This build is guaranteed to work for Linux. I cannot say anything for macOS or Windows.**
 1. Install [Python](https://python.org/download), 3.9+ should do just fine
 2. Be sure you have [FFmpeg](https://ffmpeg.org) installed
@@ -26,6 +23,10 @@ This is to help you set up your twitter bot quickly.
      - `python3 -m pip install -U discord.py aiohttp aiohttp[speedups] requests`
    - macOS:
      - `python3 -m pip install -U discord.py aiohttp aiohttp[speedups] requests`
+
+
+# Customization
+This is necessary to set up your bot properly
 
 From top to bottom, this is the order:
 1. [Twitter API tokens](https://github.com/VoxelPrismatic/twitter-logging/wiki/Creating-Twitter-API-keys)

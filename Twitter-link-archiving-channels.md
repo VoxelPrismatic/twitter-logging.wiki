@@ -24,3 +24,4 @@ tweet_link_grab_channels = [
 The bot will not reply to itself, of course. 
 
 # Next
+[Tweet refresh frequency](https://github.com/VoxelPrismatic/twitter-logging/wiki/Tweet-refresh-frequency)
